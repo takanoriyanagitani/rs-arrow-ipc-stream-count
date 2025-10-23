@@ -1,0 +1,26 @@
+[package]
+name = "rs-arrow-ipc-stream-count"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies.arrow-ipc]
+version = "56"
+default-features = false
+features = [
+]
+
+[dependencies.arrow-array]
+version = "56"
+default-features = false
+features = [
+]
+
+[dependencies.arrow-schema]
+version = "56"
+default-features = false
+features = [
+]
+
+[[bin]]
+name = "arrow-ipc-stream-count"
+path = "src/bin/arrow-ipc-stream-count.rs"
