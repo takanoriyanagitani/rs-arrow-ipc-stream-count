@@ -3,6 +3,13 @@ name = "rs-arrow-ipc-stream-count"
 version = "0.1.0"
 edition = "2024"
 
+repository = "https://github.com/takanoriyanagitani/rs-arrow-ipc-stream-count"
+description = "Counts the number of batches/rows in the IPC stream."
+license = "Apache-2.0"
+keywords = ["arrow", "ipc", "stream", "count"]
+homepage = "https://github.com/takanoriyanagitani/rs-arrow-ipc-stream-count"
+documentation = "https://docs.rs/rs-arrow-ipc-stream-count/latest"
+
 [dependencies.arrow-ipc]
 version = "56"
 default-features = false
